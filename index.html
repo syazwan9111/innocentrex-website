@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Innocentrex (M) Sdn. Bhd. — Perisian, Perkakasan IT &amp; Papan Pintar</title>
-  <meta name="description" content="Innocentrex (M) Sdn. Bhd. membangunkan perisian dan membekalkan perkakasan IT, papan pintar interaktif serta latihan kepada agensi kerajaan, universiti dan syarikat sejak 2005.">
+  <title>Innocentrex (M) Sdn. Bhd. — Perkakasan IT, Papan Pintar &amp; Latihan</title>
+  <meta name="description" content="Innocentrex (M) Sdn. Bhd. membekalkan perkakasan dan perkhidmatan IT, papan pintar interaktif serta latihan IT kepada agensi kerajaan dan swasta sejak 2005.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
@@ -13,15 +13,13 @@
 <body>
 
   <!-- ===== HEADER ===== -->
-  <header class="site-header">
+  <header class="site-header" id="top">
     <div class="container">
-      <a class="wordmark" href="index.html">Innocentrex</a>
+      <a class="wordmark" href="#">Innocentrex</a>
       <nav class="nav">
-        <a href="perisian.html">Perisian</a>
         <a href="#perkhidmatan">Perkhidmatan</a>
-        <a href="#cara">Cara kami bekerja</a>
-        <a href="#hubungi">Hubungi</a>
-        <a class="btn btn-primary btn-sm" href="perisian.html#beli">Minta sebut harga</a>
+        <a href="#tentang">Tentang Kami</a>
+        <a class="btn btn-primary btn-sm" href="#hubungi">Hubungi kami</a>
       </nav>
     </div>
   </header>
@@ -30,201 +28,125 @@
     <!-- ===== HERO ===== -->
     <section class="hero">
       <div class="container">
-        <span class="label">Innocentrex (M) Sdn. Bhd. · Sejak 2005</span>
-        <h1 class="display">Perisian dan teknologi yang benar-benar digunakan setiap hari.</h1>
-        <p class="lead">Kami membangunkan perisian untuk urusan pejabat dan membekalkan perkakasan IT, papan pintar interaktif serta latihan kepada agensi kerajaan, universiti dan syarikat.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="perisian.html">Lihat perisian kami</a>
-          <a class="btn btn-secondary" href="perisian.html#beli">Minta sebut harga</a>
+        <div>
+          <span class="label reveal">Innocentrex (M) Sdn. Bhd. · Sejak 2005</span>
+          <h1 class="display words" id="headline">Teknologi yang boleh dipercayai untuk sektor awam.</h1>
+          <p class="lead reveal" style="--d:.5s">Kami membekalkan perkakasan dan perkhidmatan IT, papan pintar interaktif serta latihan IT kepada agensi kerajaan, universiti dan syarikat sejak 2005.</p>
+          <div class="actions reveal" style="--d:.65s">
+            <a class="btn btn-light" href="#hubungi">Minta sebut harga</a>
+            <a class="btn btn-ghost" href="#perkhidmatan">Lihat perkhidmatan</a>
+          </div>
         </div>
-        <div class="trust">
-          <span>Berdaftar SSM sejak 2005</span>
-          <span>Berurusan dengan agensi kerajaan &amp; universiti</span>
-          <span>Pasukan tempatan di Kuala Lumpur</span>
+        <div class="reveal" style="--d:.4s">
+          <div class="live" aria-hidden="true">
+            <div class="live-head"><b>Pemeriksaan rangkaian</b><span class="pulse" id="live-state">Sedang menyemak</span></div>
+            <div class="live-score">
+              <div class="ring" id="ring"><span id="score">0</span></div>
+              <div><small>Skor kesihatan rangkaian</small><strong id="score-text">Menyemak peranti…</strong></div>
+            </div>
+            <ul class="devices" id="devices">
+              <li><span>Router utama</span><span class="st">Menyemak</span></li>
+              <li><span>Suis rangkaian, Aras 3</span><span class="st">Menyemak</span></li>
+              <li><span>WiFi bilik mesyuarat</span><span class="st">Menyemak</span></li>
+              <li><span>Storan NAS pejabat</span><span class="st">Menyemak</span></li>
+              <li><span>Papan pintar, Bilik Kuliah 2</span><span class="st">Menyemak</span></li>
+            </ul>
+          </div>
+          <p class="live-note">Contoh paparan</p>
         </div>
       </div>
     </section>
 
-    <!-- ===== SOFTWARE ===== -->
-    <section id="perisian" class="alt">
-      <div class="container">
-        <div class="section-head">
-          <span class="label">Perisian Innocentrex</span>
-          <h2 class="heading-1">Aplikasi yang kami bina untuk kerja harian pejabat.</h2>
-          <p class="lead">Dibina dan digunakan sendiri oleh Innocentrex, kini ditawarkan kepada syarikat dan agensi lain.</p>
-        </div>
-
-        <!-- Module: Meja Kewangan -->
-        <div class="module">
-          <div class="module-text">
-            <span class="label">Meja Kewangan</span>
-            <h3>Semua dokumen kewangan syarikat di satu meja.</h3>
-            <p>Sediakan sebut harga, invois, resit dan baucar bayaran, dan lihat setiap ringgit masuk dan keluar dalam buku tunai.</p>
-            <ul class="ticks">
-              <li>Sebut harga, invois dan resit</li>
-              <li>Baucar bayaran</li>
-              <li>Buku tunai: wang masuk dan keluar</li>
-              <li>Boleh dibuka dari beberapa PC dalam pejabat</li>
-            </ul>
-            <a class="text-link" href="perisian.html#meja-kewangan">Lihat pakej Meja Kewangan →</a>
-          </div>
-          <div>
-            <div class="app" aria-hidden="true">
-              <div class="app-bar"><i></i><i></i><i></i><b>Meja Kewangan</b><em>Buku Tunai</em></div>
-              <div class="app-body">
-                <div class="app-stats">
-                  <div class="app-stat"><small>Wang masuk</small><strong class="in">RM 48,200</strong></div>
-                  <div class="app-stat"><small>Wang keluar</small><strong class="out">RM 31,750</strong></div>
-                  <div class="app-stat"><small>Baki</small><strong>RM 16,450</strong></div>
-                </div>
-                <table>
-                  <thead><tr><th>Tarikh</th><th>Butiran</th><th>Jenis</th><th class="num">Amaun (RM)</th></tr></thead>
-                  <tbody>
-                    <tr><td>02/12</td><td>Bayaran invois INV-0142</td><td><span class="chip ok">Masuk</span></td><td class="num in">12,500.00</td></tr>
-                    <tr><td>02/12</td><td>Baucar PV-0088 · pembekal</td><td><span class="chip">Keluar</span></td><td class="num out">8,920.00</td></tr>
-                    <tr><td>01/12</td><td>Sebut harga SH-0210</td><td><span class="chip wait">Menunggu</span></td><td class="num">23,400.00</td></tr>
-                  </tbody>
-                </table>
-              </div>
-            </div>
-            <p class="mock-note">Contoh paparan</p>
-          </div>
-        </div>
-
-        <!-- Module: Threads Post -->
-        <div class="module flip">
-          <div class="module-text">
-            <span class="label">Threads Post</span>
-            <h3>Rancang dan terbitkan post Threads dari satu papan.</h3>
-            <p>Tulis post, susun dalam giliran, dan lihat status setiap post dengan jelas: sudah terbit, dijadualkan atau gagal.</p>
-            <ul class="ticks">
-              <li>Tulis dan terbit dari satu papan</li>
-              <li>Giliran post yang dijadualkan</li>
-              <li>Status setiap post sekali pandang</li>
-            </ul>
-            <a class="text-link" href="perisian.html#threads-post">Lihat pakej Threads Post →</a>
-          </div>
-          <div>
-            <div class="app" aria-hidden="true">
-              <div class="app-bar"><i></i><i></i><i></i><b>Threads Post</b><em>Giliran</em></div>
-              <div class="app-body">
-                <div class="composer">
-                  <p>Papan pintar interaktif kini tersedia untuk bilik kuliah dan bilik mesyuarat. Hubungi kami untuk demo.</p>
-                  <div class="row"><span>Jadual: Rabu, 9:00 pagi</span><span class="chip ok">Sedia</span></div>
-                </div>
-                <div class="queue">
-                  <div><span>Tips: 3 cara jaga kesihatan rangkaian pejabat</span><span class="chip ok">Terbit</span></div>
-                  <div><span>Latihan pengguna papan pintar, minggu ini</span><span class="chip wait">Dijadualkan</span></div>
-                  <div><span>Promosi akhir tahun perkakasan IT</span><span class="chip">Draf</span></div>
-                </div>
-              </div>
-            </div>
-            <p class="mock-note">Contoh paparan</p>
-          </div>
-        </div>
-
-        <!-- Module: Partner software -->
-        <div class="module">
-          <div class="module-text">
-            <span class="label">Perisian rakan</span>
-            <h3>Perlukan perisian lain? Kami uruskan perolehannya.</h3>
-            <p>Beritahu kami perisian dan jumlah lesen yang anda perlukan. Kami sediakan sebut harga, bekalan dan bantuan pemasangan.</p>
-            <a class="text-link" href="perisian.html#rakan">Lihat perisian rakan →</a>
-          </div>
-          <div class="grid">
-            <div class="card"><div class="heading-2">Lesen pejabat &amp; sistem pengendalian</div><p>Untuk PC dan komputer riba pejabat.</p></div>
-            <div class="card"><div class="heading-2">Keselamatan &amp; antivirus</div><p>Perlindungan untuk PC dan rangkaian.</p></div>
-            <div class="card"><div class="heading-2">Perisian papan pintar</div><p>Untuk Newline, Ryneon dan Fraxel.</p></div>
-          </div>
-        </div>
+    <!-- ===== MARQUEE ===== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="track">
+        <span>Newline</span><span>Ryneon</span><span>Fraxel</span><span>Agensi kerajaan</span><span>Universiti &amp; kolej</span><span>Pihak berkuasa tempatan</span><span>Syarikat swasta</span>
+        <span>Newline</span><span>Ryneon</span><span>Fraxel</span><span>Agensi kerajaan</span><span>Universiti &amp; kolej</span><span>Pihak berkuasa tempatan</span><span>Syarikat swasta</span>
       </div>
-    </section>
+    </div>
 
     <!-- ===== SERVICES ===== -->
     <section id="perkhidmatan">
       <div class="container">
-        <div class="section-head">
+        <div class="section-head reveal">
           <span class="label">Perkhidmatan</span>
-          <h2 class="heading-1">Dari perkakasan hingga latihan, satu pembekal.</h2>
+          <h2 class="heading-1">Apa yang kami bekalkan</h2>
+          <p>Satu pembekal untuk keperluan IT pejabat anda: dari perkakasan hingga pemasangan, penyelenggaraan dan latihan.</p>
         </div>
-        <div class="grid">
-          <article class="card">
-            <div class="num-dot">1</div>
+        <div class="services">
+          <article class="service reveal" style="--d:0s">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div>
             <h3 class="heading-2">Perkakasan &amp; aksesori IT</h3>
             <p>Komputer, monitor, storan NAS, peralatan rangkaian dan aksesori untuk pejabat dan makmal.</p>
           </article>
-          <article class="card">
-            <div class="num-dot">2</div>
+          <article class="service reveal" style="--d:.1s">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="13" rx="2"/><path d="M7 21l5-5 5 5M7 9l3 3 4-5"/></svg></div>
             <h3 class="heading-2">Papan pintar interaktif</h3>
-            <p>Bekalan, penghantaran dan pemasangan untuk bilik kuliah, bilik mesyuarat dan bilik darjah.</p>
+            <p>Bekalan, penghantaran dan pemasangan papan pintar interaktif untuk bilik kuliah, bilik mesyuarat dan bilik darjah.</p>
             <div class="badges"><span class="badge">Newline</span><span class="badge">Ryneon</span><span class="badge">Fraxel</span></div>
           </article>
-          <article class="card">
-            <div class="num-dot">3</div>
+          <article class="service reveal" style="--d:.2s">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></div>
             <h3 class="heading-2">Pemeriksaan kesihatan rangkaian</h3>
             <p>Semakan rangkaian di premis agensi menggunakan sistem pemantauan rangkaian Innocentrex sendiri.</p>
           </article>
-          <article class="card">
-            <div class="num-dot">4</div>
+          <article class="service reveal" style="--d:.3s">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></div>
             <h3 class="heading-2">Latihan, seminar &amp; bengkel IT</h3>
-            <p>Program latihan dan bengkel IT, termasuk latihan pengguna selepas pemasangan.</p>
+            <p>Program latihan dan bengkel berkaitan IT serta komputer, termasuk latihan pengguna selepas pemasangan.</p>
           </article>
         </div>
       </div>
     </section>
 
     <!-- ===== HOW WE WORK ===== -->
-    <section id="cara" class="dark">
+    <section class="dark">
       <div class="container">
-        <div class="section-head">
+        <div class="section-head reveal">
           <span class="label">Cara kami bekerja</span>
-          <h2 class="heading-1">Satu pasukan yang bersama anda dari awal hingga hasil.</h2>
+          <h2 class="heading-1">Bersama anda dari sebut harga hingga latihan.</h2>
         </div>
         <div class="steps">
-          <div class="step"><span class="n">01</span><h3>Penilaian</h3><p class="muted">Kami fahami keperluan, spesifikasi dan bajet anda, kemudian cadangkan penyelesaian yang sesuai.</p></div>
-          <div class="step"><span class="n">02</span><h3>Bekal &amp; pasang</h3><p class="muted">Kami sediakan sebut harga, bekalkan perkakasan atau perisian, dan pasang di premis anda.</p></div>
-          <div class="step"><span class="n">03</span><h3>Latihan &amp; sokongan</h3><p class="muted">Kami latih pengguna supaya teknologi itu benar-benar digunakan, dan kekal membantu selepas itu.</p></div>
+          <div class="step reveal" style="--d:0s"><span class="n">01</span><h3>Penilaian</h3><p class="muted">Kami fahami keperluan, spesifikasi dan bajet anda, kemudian cadangkan penyelesaian yang sesuai.</p></div>
+          <div class="step reveal" style="--d:.2s"><span class="n">02</span><h3>Bekal &amp; pasang</h3><p class="muted">Kami sediakan sebut harga, bekalkan peralatan dan pasang di premis anda.</p></div>
+          <div class="step reveal" style="--d:.4s"><span class="n">03</span><h3>Latihan &amp; sokongan</h3><p class="muted">Kami latih pengguna supaya teknologi itu benar-benar digunakan, dan kekal membantu selepas itu.</p></div>
         </div>
       </div>
     </section>
 
-    <!-- ===== SECTORS + FACTS ===== -->
-    <section>
-      <div class="container">
-        <div class="section-head">
-          <span class="label">Siapa yang kami bantu</span>
-          <h2 class="heading-1">Untuk organisasi yang perlukan pembekal yang boleh dipercayai.</h2>
+    <!-- ===== ABOUT ===== -->
+    <section id="tentang">
+      <div class="container about">
+        <div class="reveal">
+          <span class="label" style="color:var(--brand)">Tentang Kami</span>
+          <h2 class="heading-1" style="margin:16px 0 24px">Pembekal IT tempatan, berpangkalan di Kuala Lumpur.</h2>
+          <p>Innocentrex (M) Sdn. Bhd. ditubuhkan pada tahun 2005 dan berdaftar dengan Suruhanjaya Syarikat Malaysia (200501002547 / 679593-T).</p>
+          <p>Kami berurusan terus dengan agensi kerajaan, institusi pengajian tinggi dan syarikat swasta melalui sebut harga dan tender.</p>
         </div>
-        <div class="sectors">
-          <span>Agensi kerajaan</span><span>Universiti &amp; kolej</span><span>Pihak berkuasa tempatan</span><span>Syarikat berkaitan kerajaan</span><span>Syarikat swasta</span><span>Sekolah &amp; pusat latihan</span>
-        </div>
-        <div class="facts" style="margin-top:64px">
-          <div class="fact"><strong>2005</strong><span class="muted">Tahun ditubuhkan</span></div>
-          <div class="fact"><strong>3</strong><span class="muted">Jenama papan pintar interaktif</span></div>
-          <div class="fact"><strong>200501002547</strong><span class="muted">No. pendaftaran SSM (679593-T)</span></div>
+        <div class="facts">
+          <div class="fact reveal"><div class="roll" data-roll="2005"></div><small>Tahun ditubuhkan</small></div>
+          <div class="fact reveal" style="--d:.1s"><div class="roll" data-roll="21"></div><small>Tahun pengalaman</small></div>
+          <div class="fact reveal" style="--d:.2s"><div class="roll" data-roll="3"></div><small>Jenama papan pintar interaktif</small></div>
         </div>
       </div>
     </section>
 
     <!-- ===== CONTACT ===== -->
-    <section id="hubungi" class="alt">
+    <section id="hubungi" style="padding-top:0">
       <div class="container">
-        <div class="cta-band" style="margin-bottom:56px">
-          <h2 class="heading-1">Ada sebut harga, tender atau projek? Mari berbincang.</h2>
-          <div class="actions">
-            <a class="btn btn-primary" href="tel:+60330079806">Telefon 03-3007 9806</a>
-            <a class="btn btn-secondary" href="perisian.html#beli">Cara membeli</a>
+        <div class="contact-band reveal">
+          <div>
+            <span class="label" style="color:var(--accent)">Hubungi</span>
+            <h2 class="heading-1" style="margin:16px 0">Ada sebut harga, tender atau projek? Mari berbincang.</h2>
+            <p>Hubungi kami dengan spesifikasi atau dokumen sebut harga anda, dan kami akan membalas secepat mungkin.</p>
+            <div class="actions" style="margin-top:24px"><a class="btn btn-light" href="tel:+60330079806">Telefon 03-3007 9806</a></div>
           </div>
-        </div>
-        <div class="contact">
           <dl>
-            <dt class="label muted">Alamat</dt>
+            <dt class="label">Alamat</dt>
             <dd>2-3-31H, Tingkat 3, Wisma Rampai,<br>Jalan 34/26, Rampai Town Centre,<br>Setapak, 53300 Kuala Lumpur</dd>
-          </dl>
-          <dl>
-            <dt class="label muted">Telefon</dt>
+            <dt class="label">Telefon</dt>
             <dd><a href="tel:+60330079806">03-3007 9806</a></dd>
-            <dt class="label muted">Laman web</dt>
+            <dt class="label">Laman web</dt>
             <dd>innocentrexsdnbhd.com</dd>
           </dl>
         </div>
@@ -236,9 +158,84 @@
   <footer class="site-footer">
     <div class="container small">
       <span>© 2026 Innocentrex (M) Sdn. Bhd. (200501002547 / 679593-T)</span>
-      <span><a href="perisian.html">Perisian</a><a href="#perkhidmatan">Perkhidmatan</a><a href="#hubungi">Hubungi</a></span>
+      <span>innocentrexsdnbhd.com</span>
     </div>
   </footer>
 
+  <!-- ===== ANIMATION ===== -->
+  <script>
+  (function () {
+    var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // Header turns light once you scroll past the hero
+    var header = document.getElementById('top');
+    function onScroll() { header.classList.toggle('scrolled', window.scrollY > 40); }
+    window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+    // Headline appears word by word
+    var h = document.getElementById('headline');
+    var words = h.textContent.split(' ');
+    h.textContent = '';
+    words.forEach(function (word, i) {
+      var outer = document.createElement('span'); outer.className = 'w';
+      var inner = document.createElement('span'); inner.textContent = word;
+      inner.style.transitionDelay = (0.08 * i) + 's';
+      outer.appendChild(inner); h.appendChild(outer);
+      if (i < words.length - 1) h.appendChild(document.createTextNode(' '));
+    });
+    setTimeout(function () { h.classList.add('in'); }, 100);
+
+    // Rolling numbers (like a meter)
+    document.querySelectorAll('.roll').forEach(function (el) {
+      el.getAttribute('data-roll').split('').forEach(function (d, i) {
+        var col = document.createElement('span'); col.className = 'col';
+        for (var n = 0; n <= 9; n++) { var s = document.createElement('span'); s.textContent = n; col.appendChild(s); }
+        col.setAttribute('data-d', d); col.style.setProperty('--d', (0.12 * i) + 's');
+        el.appendChild(col);
+      });
+    });
+    function roll(el) { el.querySelectorAll('.col').forEach(function (c) { c.style.transform = 'translateY(-' + (Number(c.getAttribute('data-d')) * 60) + 'px)'; }); }
+
+    // Reveal things as they scroll into view
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        e.target.classList.add('in');
+        e.target.querySelectorAll('.roll').forEach(roll);
+        io.unobserve(e.target);
+      });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+    // Safety net: anything already on screen is shown even if the observer is slow
+    setTimeout(function () {
+      document.querySelectorAll('.reveal:not(.in)').forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        if (r.top < window.innerHeight && r.bottom > 0) { el.classList.add('in'); el.querySelectorAll('.roll').forEach(roll); }
+      });
+    }, 1500);
+
+    // Live network check: devices turn healthy one by one, then it starts again
+    var rows = document.querySelectorAll('#devices .st');
+    var ring = document.getElementById('ring'), score = document.getElementById('score');
+    var scoreText = document.getElementById('score-text'), state = document.getElementById('live-state');
+    var results = [['ok', 'Sihat'], ['ok', 'Sihat'], ['warn', 'Isyarat lemah'], ['ok', 'Sihat'], ['ok', 'Sihat']];
+    function setScore(v) { ring.style.setProperty('--p', v); score.textContent = v; }
+    function run() {
+      rows.forEach(function (r) { r.className = 'st'; r.textContent = 'Menyemak'; });
+      setScore(0); scoreText.textContent = 'Menyemak peranti…'; state.textContent = 'Sedang menyemak';
+      rows.forEach(function (r, i) {
+        setTimeout(function () {
+          r.className = 'st ' + results[i][0]; r.textContent = results[i][1];
+          setScore(Math.round((i + 1) / rows.length * 92));
+          if (i === rows.length - 1) { scoreText.textContent = '4 sihat, 1 perlu perhatian'; state.textContent = 'Selesai'; }
+        }, 900 + i * 700);
+      });
+    }
+    if (still) {
+      rows.forEach(function (r, i) { r.className = 'st ' + results[i][0]; r.textContent = results[i][1]; });
+      setScore(92); scoreText.textContent = '4 sihat, 1 perlu perhatian'; state.textContent = 'Selesai';
+    } else { run(); setInterval(run, 9000); }
+  })();
+  </script>
 </body>
 </html>
