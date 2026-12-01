@@ -17,6 +17,12 @@
     // Hero
     'Innocentrex (M) Sdn. Bhd. · Sejak 2005': 'Innocentrex (M) Sdn. Bhd. · Since 2005',
     'Teknologi yang boleh dipercayai untuk sektor awam.': 'Technology the public sector can rely on.',
+    'Teknologi dan Perkhidmatan yang diyakini untuk semua.': 'Technology and services everyone can trust.',
+    'Kami membekalkan SmartBoard, rangkaian Wi-Fi, CCTV, pelayan dan penyelesaian ICT kepada agensi kerajaan, universiti dan syarikat sejak 2005.': 'We supply SmartBoards, Wi-Fi networks, CCTV, servers and ICT solutions to government agencies, universities and companies since 2005.',
+    'Innocentrex (M) Sdn. Bhd. — SmartBoard, Rangkaian & Penyelesaian ICT': 'Innocentrex (M) Sdn. Bhd. — SmartBoards, Networking & ICT Solutions',
+    'Innocentrex (M) Sdn. Bhd. membekalkan SmartBoard, rangkaian Wi-Fi, CCTV, pelayan dan penyelesaian ICT kepada agensi kerajaan, universiti dan syarikat sejak 2005.': 'Innocentrex (M) Sdn. Bhd. supplies SmartBoards, Wi-Fi networks, CCTV, servers and ICT solutions to government agencies, universities and companies since 2005.',
+    'SmartBoard daripada tiga jenama.': 'SmartBoards from three brands.',
+    'Kami membekal, memasang dan menyokong SmartBoard untuk bilik darjah, bilik mesyuarat dan pusat latihan.': 'We supply, install and support SmartBoards for classrooms, meeting rooms and training centres.',
     'Kami membekalkan papan pintar interaktif, rangkaian Wi-Fi, CCTV, pelayan dan penyelesaian ICT kepada agensi kerajaan, universiti dan syarikat sejak 2005.': 'We supply interactive smart boards, Wi-Fi networks, CCTV, servers and ICT solutions to government agencies, universities and companies since 2005.',
     'WhatsApp untuk sebut harga': 'WhatsApp for a quotation',
     'Lihat produk': 'View products',
@@ -67,6 +73,7 @@
     'Jenama ICT yang kami bekalkan': 'ICT brands we supply',
     'Wi-Fi & rangkaian': 'Wi-Fi & networking',
     'Suis & pelayan': 'Switches & servers',
+    'Komputer, suis & pelayan': 'Computers, switches & servers',
     'Portal Wi-Fi & bil': 'Wi-Fi portal & billing',
     'Spesifikasi daripada brosur pengeluar dan mungkin berubah. Konfigurasi sebenar disahkan dalam setiap sebut harga.': 'Specifications are from manufacturer brochures and may change. The exact configuration is confirmed in each quotation.',
 
