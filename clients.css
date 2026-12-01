@@ -1,0 +1,13 @@
+/* Client logo rows: two strips that drift in opposite directions; they pause when you point at them */
+.logo-rows { display: grid; gap: 16px; overflow: hidden; -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent); }
+.logo-row { overflow: hidden; }
+.logo-track { display: flex; gap: 16px; width: max-content; animation: logos 45s linear infinite; }
+.logo-row.rev .logo-track { animation-direction: reverse; animation-duration: 40s; }
+.logo-rows:hover .logo-track { animation-play-state: paused; }
+@keyframes logos { to { transform: translateX(calc(-50% - 8px)); } }
+.lg { flex: none; width: 200px; height: 104px; display: grid; place-items: center; padding: 16px 20px; background: #ffffff; border: 1px solid var(--line); border-radius: 14px; text-align: center; transition: border-color .2s, transform .2s; }
+.lg:hover { border-color: var(--brand); transform: translateY(-3px); }
+.lg img { max-width: 100%; max-height: 72px; object-fit: contain; filter: grayscale(1); opacity: .8; transition: filter .3s, opacity .3s; }
+.lg:hover img { filter: none; opacity: 1; }
+.lg span { font-weight: 700; font-size: 14px; line-height: 18px; color: var(--ink-muted); }
+@media (prefers-reduced-motion: reduce) { .logo-track { animation: none; flex-wrap: wrap; width: auto; justify-content: center; } }
