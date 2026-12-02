@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
-  <link rel="stylesheet" href="../styles.css?v=11">
+  <link rel="stylesheet" href="../styles.css?v=13">
   <link rel="stylesheet" href="../clients.css?v=1">
   <link rel="stylesheet" href="../brands.css?v=2">
 </head>
@@ -22,7 +22,7 @@
       <nav class="nav">
         <a href="../#jenama">Produk</a>
         <a href="../#perkhidmatan">Perkhidmatan</a>
-        <a href="./" aria-current="page">Semakan Rangkaian</a>
+        <a href="./" aria-current="page" class="nav-promo">Semakan Rangkaian <em>Percuma</em></a>
         <a href="../#pelanggan">Pelanggan</a>
         <a href="../#tentang">Tentang Kami</a>
         <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Tukar bahasa / Change language"><span data-l="ms">BM</span><span data-l="en">EN</span></button>
@@ -36,11 +36,12 @@
     <section class="hero inhc-top">
       <div class="container">
         <div>
+          <span class="promo-pill reveal"><b>PROMOSI</b><span>Semakan rangkaian PERCUMA</span></span>
           <span class="label reveal">Produk Innocentrex · INHC</span>
           <h1 class="display reveal" style="--d:.1s">Rangkaian perlahan? Kami kenal pasti puncanya dalam satu lawatan.</h1>
           <p class="lead reveal" style="--d:.2s">INHC (Innocentrex Network Health Check) ialah perisian semakan kesihatan rangkaian yang dibangunkan sendiri oleh Innocentrex. Juruteknik kami menyemak rangkaian, peranti, Wi-Fi dan internet di premis anda, lalu menyerahkan laporan rasmi dalam Bahasa Melayu lengkap dengan skor dan cadangan tindakan.</p>
           <div class="actions reveal" style="--d:.3s">
-            <a class="btn btn-wa" href="https://wa.me/60143737911?text=Salam%20Innocentrex%2C%20saya%20ingin%20tempah%20semakan%20kesihatan%20rangkaian%20(INHC)%20untuk%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.6z"/><path d="M9 9.5c.3 2.2 2.3 4.2 4.5 4.6l1.2-1.2 1.8.8-.3 1.6c-3.6.4-7.6-3.6-7.2-7.2l1.6-.3.8 1.8z"/></svg> Tempah semakan INHC</a>
+            <a class="btn btn-wa" href="https://wa.me/60143737911?text=Salam%20Innocentrex%2C%20saya%20ingin%20tempah%20semakan%20kesihatan%20rangkaian%20PERCUMA%20(INHC)%20untuk%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.6z"/><path d="M9 9.5c.3 2.2 2.3 4.2 4.5 4.6l1.2-1.2 1.8.8-.3 1.6c-3.6.4-7.6-3.6-7.2-7.2l1.6-.3.8 1.8z"/></svg> Tempah semakan PERCUMA</a>
             <a class="btn btn-ghost" href="#disemak">Apa yang disemak</a>
           </div>
         </div>
@@ -62,6 +63,25 @@
           <span class="chip chip-find"><b class="k">7 Kritikal</b><b class="a">7 Amaran</b></span>
           <span class="chip chip-pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg><span>Laporan PDF sedia</span></span>
         </figure>
+      </div>
+    </section>
+
+    <!-- ===== FREE PROMO ===== -->
+    <section class="promo-band">
+      <div class="container">
+        <div class="promo-card reveal">
+          <div class="promo-price"><span class="was">Kos kepada anda</span><strong>PERCUMA</strong><small>Tiada caj · Tiada komitmen</small></div>
+          <div class="promo-body">
+            <h2 class="heading-1">Semakan kesihatan rangkaian percuma untuk organisasi anda.</h2>
+            <p>Kami percaya setiap pejabat patut tahu keadaan sebenar rangkaiannya. Tempah semakan INHC tanpa sebarang kos, dan simpan laporannya walaupun anda tidak membeli apa-apa daripada kami.</p>
+            <ul class="promo-list">
+              <li>Lawatan dan semakan di tapak oleh juruteknik Innocentrex</li>
+              <li>Laporan rasmi PDF dalam Bahasa Melayu dengan skor 0–100</li>
+              <li>Senarai inventori peranti dalam Excel</li>
+              <li>Cadangan tindakan bagi setiap masalah yang ditemui</li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -120,10 +140,10 @@
           <li class="reveal" style="--d:0.3s"><span class="n">04</span><h4>Laporan diserahkan</h4><p>Laporan PDF dan senarai inventori diserahkan untuk tindakan dan rekod anda.</p></li>
         </ol>
         <div class="inhc-cta reveal" id="tempah">
-          <div><h3>Tempah semakan kesihatan rangkaian untuk pejabat anda.</h3><p>Beritahu kami lokasi dan masalah yang dihadapi, dan kami akan aturkan lawatan.</p></div>
-          <a class="btn btn-wa" href="https://wa.me/60143737911?text=Salam%20Innocentrex%2C%20saya%20ingin%20tempah%20semakan%20kesihatan%20rangkaian%20(INHC)%20untuk%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.6z"/><path d="M9 9.5c.3 2.2 2.3 4.2 4.5 4.6l1.2-1.2 1.8.8-.3 1.6c-3.6.4-7.6-3.6-7.2-7.2l1.6-.3.8 1.8z"/></svg> Tempah semakan INHC</a>
+          <div><h3>Tempah semakan PERCUMA untuk pejabat anda.</h3><p>Beritahu kami lokasi dan masalah yang dihadapi, dan kami akan aturkan lawatan tanpa sebarang caj.</p></div>
+          <a class="btn btn-wa" href="https://wa.me/60143737911?text=Salam%20Innocentrex%2C%20saya%20ingin%20tempah%20semakan%20kesihatan%20rangkaian%20PERCUMA%20(INHC)%20untuk%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.6z"/><path d="M9 9.5c.3 2.2 2.3 4.2 4.5 4.6l1.2-1.2 1.8.8-.3 1.6c-3.6.4-7.6-3.6-7.2-7.2l1.6-.3.8 1.8z"/></svg> Tempah semakan PERCUMA</a>
         </div>
-        <p class="fine">Semakan dijalankan dengan kebenaran bertulis dan terhad kepada kesihatan serta prestasi rangkaian (bukan ujian penembusan). Paparan di atas menggunakan data simulasi.</p>
+        <p class="fine">Promosi: satu semakan percuma bagi setiap organisasi, tertakluk kepada jadual juruteknik. Semakan dijalankan dengan kebenaran bertulis dan terhad kepada kesihatan serta prestasi rangkaian (bukan ujian penembusan). Paparan di atas menggunakan data simulasi.</p>
       </div>
     </section>
   </main>
@@ -140,7 +160,7 @@
   <a class="wa-float" href="https://wa.me/60143737911?text=Salam%20Innocentrex%2C%20saya%20ingin%20bertanya%20tentang%20" target="_blank" rel="noopener" aria-label="WhatsApp Innocentrex"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.6z"/><path d="M9 9.5c.3 2.2 2.3 4.2 4.5 4.6l1.2-1.2 1.8.8-.3 1.6c-3.6.4-7.6-3.6-7.2-7.2l1.6-.3.8 1.8z"/></svg><span>WhatsApp kami</span></a>
 
   <!-- ===== LANGUAGE (BM / EN) + E-MAIL ===== -->
-  <script src="../i18n.js?v=6"></script>
+  <script src="../i18n.js?v=8"></script>
   <script src="../email.js?v=1"></script>
 
   <script>

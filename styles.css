@@ -338,3 +338,28 @@ section { padding: 96px 0; }
 @keyframes chip-bob { 0%, 100% { translate: 0 0; } 50% { translate: 0 -5px; } }
 @media (max-width: 560px) { .chip { font-size: 11px; padding: 7px 10px; } .chip-done { left: -6px; } .chip-find { right: -6px; } }
 @media (prefers-reduced-motion: reduce) { .shot-frame { animation: none; } .chip { opacity: 1; transform: none; } .scan { display: none; } }
+
+/* ---------- INHC free promotion ---------- */
+.nav-promo { display: inline-flex !important; align-items: center; gap: 6px; }
+.nav-promo em { font-style: normal; font-size: 10.5px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; padding: 2px 7px; border-radius: 999px; background: var(--accent); color: #ffffff; line-height: 15px; animation: promo-glow 2.4s ease-in-out infinite; }
+@keyframes promo-glow { 0%, 100% { box-shadow: 0 0 0 0 rgba(242, 140, 15, .55); } 50% { box-shadow: 0 0 0 5px rgba(242, 140, 15, 0); } }
+.promo-pill { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 18px; padding: 6px 14px 6px 6px; border-radius: 999px; background: rgba(255, 255, 255, .14); border: 1px solid rgba(255, 255, 255, .3); font-weight: 700; font-size: 14px; position: relative; overflow: hidden; }
+.promo-pill b { background: var(--accent); color: #ffffff; padding: 4px 10px; border-radius: 999px; font-size: 11px; letter-spacing: .08em; }
+.promo-pill::after { content: ""; position: absolute; inset: 0; background: linear-gradient(100deg, transparent 30%, rgba(255, 255, 255, .35) 50%, transparent 70%); transform: translateX(-100%); animation: promo-shine 3.2s ease-in-out 1.5s infinite; }
+@keyframes promo-shine { 0% { transform: translateX(-100%); } 45%, 100% { transform: translateX(100%); } }
+.inhc-top .label { display: block; }
+.promo-band { padding: 72px 0 0; }
+.promo-card { display: grid; grid-template-columns: 300px 1fr; gap: 40px; align-items: center; padding: 40px; border-radius: 20px; background: #ffffff; border: 2px solid var(--accent); box-shadow: 0 24px 50px -30px rgba(242, 140, 15, .6); position: relative; overflow: hidden; }
+.promo-card::before { content: ""; position: absolute; right: -90px; top: -90px; width: 240px; height: 240px; border-radius: 50%; background: radial-gradient(circle, rgba(242, 140, 15, .16), transparent 70%); }
+.promo-price { text-align: center; padding: 28px 20px; border-radius: 16px; background: linear-gradient(135deg, #fff4e5, #ffe7c7); }
+.promo-price .was { display: block; font-size: 13px; font-weight: 600; color: #8a4600; }
+.promo-price strong { display: block; font-size: 52px; line-height: 60px; font-weight: 800; letter-spacing: -0.02em; color: #c25e00; margin: 6px 0; }
+.promo-price small { font-size: 13px; font-weight: 700; color: #8a4600; }
+.promo-body h2 { font-size: 30px; line-height: 36px; }
+.promo-body p { color: var(--ink-muted); margin: 12px 0 18px; }
+.promo-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 24px; }
+.promo-list li { position: relative; padding-left: 28px; font-weight: 600; font-size: 14px; line-height: 21px; }
+.promo-list li::before { content: ""; position: absolute; left: 0; top: 1px; width: 18px; height: 18px; border-radius: 50%; background: #16a34a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center / 12px no-repeat; }
+@media (max-width: 900px) { .promo-card { grid-template-columns: 1fr; padding: 24px; gap: 24px; } .promo-list { grid-template-columns: 1fr; } .promo-body h2 { font-size: 24px; line-height: 30px; } .promo-band { padding-top: 56px; } }
+@media (prefers-reduced-motion: reduce) { .promo-pill::after, .nav-promo em { animation: none; } }
+@media (max-width: 900px) { .nav .nav-promo { display: none !important; } }

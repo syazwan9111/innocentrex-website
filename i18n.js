@@ -84,6 +84,23 @@
     'Spesifikasi daripada brosur pengeluar dan mungkin berubah. Konfigurasi sebenar disahkan dalam setiap sebut harga.': 'Specifications are from manufacturer brochures and may change. The exact configuration is confirmed in each quotation.',
 
     // INHC
+    'Percuma': 'Free',
+    'PROMOSI': 'PROMO',
+    'Semakan rangkaian PERCUMA': 'FREE network check',
+    'Semakan rangkaian PERCUMA →': 'FREE network check →',
+    'Tempah semakan PERCUMA': 'Book a FREE check',
+    'Kos kepada anda': 'Cost to you',
+    'PERCUMA': 'FREE',
+    'Tiada caj · Tiada komitmen': 'No charge · No commitment',
+    'Semakan kesihatan rangkaian percuma untuk organisasi anda.': 'A free network health check for your organisation.',
+    'Kami percaya setiap pejabat patut tahu keadaan sebenar rangkaiannya. Tempah semakan INHC tanpa sebarang kos, dan simpan laporannya walaupun anda tidak membeli apa-apa daripada kami.': 'We believe every office should know the real state of its network. Book an INHC check at no cost, and keep the report even if you buy nothing from us.',
+    'Lawatan dan semakan di tapak oleh juruteknik Innocentrex': 'An on-site visit and check by an Innocentrex technician',
+    'Laporan rasmi PDF dalam Bahasa Melayu dengan skor 0–100': 'A formal PDF report in Bahasa Malaysia with a 0–100 score',
+    'Senarai inventori peranti dalam Excel': 'A device inventory in Excel',
+    'Cadangan tindakan bagi setiap masalah yang ditemui': 'Recommended actions for every problem found',
+    'Tempah semakan PERCUMA untuk pejabat anda.': 'Book a FREE check for your office.',
+    'Beritahu kami lokasi dan masalah yang dihadapi, dan kami akan aturkan lawatan tanpa sebarang caj.': 'Tell us the location and the problems you are facing, and we will arrange a visit at no charge.',
+    'Promosi: satu semakan percuma bagi setiap organisasi, tertakluk kepada jadual juruteknik. Semakan dijalankan dengan kebenaran bertulis dan terhad kepada kesihatan serta prestasi rangkaian (bukan ujian penembusan). Paparan di atas menggunakan data simulasi.': 'Promotion: one free check per organisation, subject to technician availability. Checks are carried out with written permission and are limited to network health and performance (not penetration testing). The screens above use simulated data.',
     'Semakan selesai · 1.1 minit': 'Check complete · 1.1 min',
     '7 Kritikal': '7 Critical',
     '7 Amaran': '7 Warnings',
@@ -214,7 +231,8 @@
   var WA_EN = {
     'Salam Innocentrex, saya ingin minta sebut harga untuk ': 'Hello Innocentrex, I would like a quotation for ',
     'Salam Innocentrex, saya ingin bertanya tentang ': 'Hello Innocentrex, I would like to ask about ',
-    'Salam Innocentrex, saya ingin tempah semakan kesihatan rangkaian (INHC) untuk ': 'Hello Innocentrex, I would like to book a network health check (INHC) for '
+    'Salam Innocentrex, saya ingin tempah semakan kesihatan rangkaian (INHC) untuk ': 'Hello Innocentrex, I would like to book a network health check (INHC) for ',
+    'Salam Innocentrex, saya ingin tempah semakan kesihatan rangkaian PERCUMA (INHC) untuk ': 'Hello Innocentrex, I would like to book a FREE network health check (INHC) for '
   };
 
   // Which language? A ?lang=en or ?lang=ms link wins, then the visitor's last choice, then Bahasa Malaysia
