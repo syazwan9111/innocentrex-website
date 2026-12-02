@@ -296,3 +296,14 @@ section { padding: 96px 0; }
 .nav a, .nav .btn { white-space: nowrap; }
 @media (max-width: 1140px) and (min-width: 901px) { .nav { gap: 14px; } .nav a:not(.btn) { font-size: 14px; } .site-header .wordmark { font-size: 21px; } .site-header .wordmark img { width: 34px; } }
 .site-header .container { gap: 24px; }
+
+/* ---------- INHC page ---------- */
+.inhc-top .display { font-size: 46px; line-height: 52px; }
+.inhc-top .inhc-shot img { border-color: rgba(255, 255, 255, .25); box-shadow: 0 30px 60px -20px rgba(0, 0, 0, .4); }
+.inhc-benefits-grid { grid-template-columns: 1fr 1fr; gap: 20px; }
+.inhc-benefits-grid li { background: var(--surface-200); border: 1px solid var(--line); border-radius: 14px; padding: 24px; }
+.inhc-benefits-grid h3 { font-size: 19px; }
+.inhc-benefits-grid p { font-size: 15px; line-height: 23px; }
+.nav a[aria-current="page"] { opacity: 1; font-weight: 700; }
+#disemak .inhc-pair { margin-top: 56px; }
+@media (max-width: 900px) { .inhc-top .display { font-size: 34px; line-height: 40px; } .inhc-benefits-grid { grid-template-columns: 1fr; } }

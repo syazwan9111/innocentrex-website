@@ -84,6 +84,11 @@
     'Spesifikasi daripada brosur pengeluar dan mungkin berubah. Konfigurasi sebenar disahkan dalam setiap sebut harga.': 'Specifications are from manufacturer brochures and may change. The exact configuration is confirmed in each quotation.',
 
     // INHC
+    'Kelebihan': 'Benefits',
+    'Kenapa INHC': 'Why INHC',
+    'Proses': 'Process',
+    'INHC – Semakan Kesihatan Rangkaian | Innocentrex (M) Sdn. Bhd.': 'INHC – Network Health Check | Innocentrex (M) Sdn. Bhd.',
+    'INHC (Innocentrex Network Health Check): semakan kesihatan rangkaian, peranti, Wi-Fi dan internet di premis anda, dengan laporan rasmi Bahasa Melayu, skor dan cadangan tindakan.': 'INHC (Innocentrex Network Health Check): a health check of the network, devices, Wi-Fi and internet at your premises, with a formal report in Bahasa Malaysia, a score and recommended actions.',
     'Semakan Rangkaian': 'Network Check',
     'Contoh paparan ·': 'Sample display ·',
     'Kenali INHC →': 'Discover INHC →',
