@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
-  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="styles.css?v=6">
   <link rel="stylesheet" href="clients.css?v=1">
   <link rel="stylesheet" href="brands.css?v=2">
 </head>
@@ -20,8 +20,25 @@
     <div class="container">
       <a class="wordmark" href="#"><img src="logo-icon.svg" alt="">Innocentrex</a>
       <nav class="nav">
-        <a href="#produk">Produk</a>
-        <a href="#perkhidmatan">Perkhidmatan</a>
+        <div class="nav-dd">
+          <a href="#produk" aria-haspopup="true">Produk<svg class="dd-caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <div class="dd-menu">
+            <a href="#produk">SmartBoard</a>
+            <a href="#aksesori">Aksesori &amp; tambahan</a>
+            <a href="#jenama">Jenama yang kami bekalkan</a>
+          </div>
+        </div>
+        <div class="nav-dd">
+          <a href="#perkhidmatan" aria-haspopup="true">Perkhidmatan<svg class="dd-caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <div class="dd-menu">
+            <a href="#svc-rangkaian">Rangkaian &amp; Wi-Fi</a>
+            <a href="#svc-keselamatan">Keselamatan &amp; pengawasan</a>
+            <a href="#svc-komunikasi">Komunikasi</a>
+            <a href="#svc-av">Audio visual</a>
+            <a href="#svc-pelayan">Pelayan &amp; infrastruktur</a>
+            <a href="#svc-sokongan">Perkhidmatan &amp; sokongan</a>
+          </div>
+        </div>
         <a href="#pelanggan">Pelanggan</a>
         <a href="#tentang">Tentang Kami</a>
         <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Tukar bahasa / Change language"><span data-l="ms">BM</span><span data-l="en">EN</span></button>
@@ -118,7 +135,7 @@
           </article>
         </div>
 
-        <div class="sub-head reveal"><h3>Aksesori &amp; tambahan</h3><span class="muted">Untuk persidangan video, kelas hibrid dan aplikasi Windows</span></div>
+        <div class="sub-head reveal" id="aksesori"><h3>Aksesori &amp; tambahan</h3><span class="muted">Untuk persidangan video, kelas hibrid dan aplikasi Windows</span></div>
         <div class="agrid">
           <div class="acard reveal"><strong>Newline 4K AI Camera (TC-4N22M)</strong><span>Auto-fokus &amp; auto-framing AI, 120°, mikrofon dwi</span></div>
           <div class="acard reveal" style="--d:.05s"><strong>Avonic CM32 PTZ Camera</strong><span>4K, zum optik 20×, penjejakan penyampai</span></div>
@@ -128,7 +145,7 @@
           <div class="acard reveal" style="--d:.25s"><strong>Pen stylus, stand &amp; pendakap</strong><span>Stand mudah alih beroda atau pendakap dinding VESA</span></div>
         </div>
 
-        <div class="sub-head reveal"><h3>Jenama ICT yang kami bekalkan</h3></div>
+        <div class="sub-head reveal" id="jenama"><h3>Jenama ICT yang kami bekalkan</h3></div>
         <div class="bw">
           <div class="bw-card reveal" style="--d:0.00s"><small>Wi-Fi, rangkaian &amp; firewall</small><div class="bw-logos">
             <span class="bl" style="--k:0"><i class="bl-cisco" style="--n:0" role="img" aria-label="Cisco"></i></span>
@@ -185,32 +202,32 @@
           <p>Dari reka bentuk dan bekalan hingga pemasangan, penyelenggaraan dan latihan.</p>
         </div>
         <div class="services">
-          <article class="service reveal">
+          <article id="svc-rangkaian" class="service reveal">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M2 9a15 15 0 0 1 20 0"/><circle cx="12" cy="19" r="1"/></svg></div>
             <h3 class="heading-2">Rangkaian &amp; Wi-Fi</h3>
             <ul><li>Sistem Wi-Fi dalaman &amp; luaran</li><li>Pautan point-to-point &amp; multipoint</li><li>Pengkabelan berstruktur</li><li>Penghalaan &amp; pensuisan rangkaian</li></ul>
           </article>
-          <article class="service reveal" style="--d:.1s">
+          <article id="svc-keselamatan" class="service reveal" style="--d:.1s">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
             <h3 class="heading-2">Keselamatan &amp; pengawasan</h3>
             <ul><li>CCTV IP</li><li>Kawalan akses biometrik &amp; pintu</li><li>Sistem penggera</li><li>Keselamatan rangkaian &amp; firewall</li></ul>
           </article>
-          <article class="service reveal" style="--d:.2s">
+          <article id="svc-komunikasi" class="service reveal" style="--d:.2s">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
             <h3 class="heading-2">Komunikasi</h3>
             <ul><li>Komunikasi bersepadu</li><li>IP-PABX, SIP trunk &amp; VoIP</li><li>Persidangan video</li><li>TV hospitaliti (MATV / IPTV)</li></ul>
           </article>
-          <article class="service reveal">
+          <article id="svc-av" class="service reveal">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="13" rx="2"/><path d="M7 21l5-5 5 5"/></svg></div>
             <h3 class="heading-2">Audio visual</h3>
             <ul><li>Sistem bunyi &amp; P.A.</li><li>Integrasi AV &amp; projektor</li><li>Paparan LED &amp; papan tanda digital</li><li>Bilik darjah &amp; pejabat pintar</li></ul>
           </article>
-          <article class="service reveal" style="--d:.1s">
+          <article id="svc-pelayan" class="service reveal" style="--d:.1s">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="7" rx="1.5"/><rect x="3" y="14" width="18" height="7" rx="1.5"/><path d="M7 6.5h.01M7 17.5h.01"/></svg></div>
             <h3 class="heading-2">Pelayan &amp; infrastruktur</h3>
             <ul><li>Pelayan &amp; storan</li><li>Stesen kerja &amp; komputer riba</li><li>Rak &amp; UPS</li><li>VSAT &amp; rangkaian gelombang mikro</li></ul>
           </article>
-          <article class="service reveal" style="--d:.2s">
+          <article id="svc-sokongan" class="service reveal" style="--d:.2s">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div>
             <h3 class="heading-2">Perkhidmatan &amp; sokongan</h3>
             <ul><li>Reka bentuk penyelesaian</li><li>Perundingan &amp; latihan produk</li><li>Sokongan teknikal &amp; penyelenggaraan</li><li>Perkhidmatan terurus &amp; pemantauan NOC 24/7</li></ul>
@@ -306,7 +323,8 @@
   <a class="wa-float" href="https://wa.me/60143737911?text=Salam%20Innocentrex%2C%20saya%20ingin%20bertanya%20tentang%20" target="_blank" rel="noopener" aria-label="WhatsApp Innocentrex"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.6z"/><path d="M9 9.5c.3 2.2 2.3 4.2 4.5 4.6l1.2-1.2 1.8.8-.3 1.6c-3.6.4-7.6-3.6-7.2-7.2l1.6-.3.8 1.8z"/></svg><span>WhatsApp kami</span></a>
 
   <!-- ===== LANGUAGE (BM / EN) ===== -->
-  <script src="i18n.js?v=2"></script>
+  <script src="i18n.js?v=3"></script>
+  <script src="email.js?v=1"></script>
 
   <!-- ===== ANIMATION ===== -->
   <script>

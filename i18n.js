@@ -71,6 +71,8 @@
     'Pen stylus, stand & pendakap': 'Stylus pens, stands & mounts',
     'Stand mudah alih beroda atau pendakap dinding VESA': 'Mobile stand on wheels or VESA wall mount',
     'Jenama ICT yang kami bekalkan': 'ICT brands we supply',
+    'Jenama yang kami bekalkan': 'Brands we supply',
+    'Audio visual': 'Audio visual',
     'Wi-Fi & rangkaian': 'Wi-Fi & networking',
     'Suis & pelayan': 'Switches & servers',
     'Komputer, suis & pelayan': 'Computers, switches & servers',
