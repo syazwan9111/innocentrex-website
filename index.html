@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
-  <link rel="stylesheet" href="styles.css?v=13">
+  <link rel="stylesheet" href="styles.css?v=14">
   <link rel="stylesheet" href="clients.css?v=1">
   <link rel="stylesheet" href="brands.css?v=2">
 </head>
@@ -20,9 +20,15 @@
     <div class="container">
       <a class="wordmark" href="#"><img src="logo-icon.svg" alt="">Innocentrex</a>
       <nav class="nav">
-        <a href="#jenama">Produk</a>
+        <div class="nav-dd">
+          <a href="#jenama" class="dd-top" aria-haspopup="true">Produk<i class="dd-alert" aria-hidden="true"></i><svg class="dd-caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <div class="dd-menu">
+            <a href="#jenama"><b>ICT &amp; Rangkaian</b><small>SmartBoard, rangkaian, CCTV &amp; jenama yang kami bekalkan</small></a>
+            <a href="inhc/"><b>Semakan Rangkaian <em>Percuma</em></b><small>Semakan kesihatan rangkaian INHC di premis anda</small></a>
+            <a href="agriculture/"><b>Pertanian &amp; Growmax</b><small>Growmax Booster Organik &amp; penyelesaian pertanian</small></a>
+          </div>
+        </div>
         <a href="#perkhidmatan">Perkhidmatan</a>
-        <a href="inhc/" class="nav-promo">Semakan Rangkaian <em>Percuma</em></a>
         <a href="#pelanggan">Pelanggan</a>
         <a href="#tentang">Tentang Kami</a>
         <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Tukar bahasa / Change language"><span data-l="ms">BM</span><span data-l="en">EN</span></button>
@@ -307,8 +313,9 @@
   <a class="wa-float" href="https://wa.me/60143737911?text=Salam%20Innocentrex%2C%20saya%20ingin%20bertanya%20tentang%20" target="_blank" rel="noopener" aria-label="WhatsApp Innocentrex"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.6z"/><path d="M9 9.5c.3 2.2 2.3 4.2 4.5 4.6l1.2-1.2 1.8.8-.3 1.6c-3.6.4-7.6-3.6-7.2-7.2l1.6-.3.8 1.8z"/></svg><span>WhatsApp kami</span></a>
 
   <!-- ===== LANGUAGE (BM / EN) ===== -->
-  <script src="i18n.js?v=8"></script>
+  <script src="i18n.js?v=9"></script>
   <script src="email.js?v=1"></script>
+  <script src="nav.js?v=1"></script>
 
   <!-- ===== ANIMATION ===== -->
   <script>

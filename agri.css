@@ -1,0 +1,98 @@
+/* Innocentrex website: Agriculture page (green theme for Growmax) */
+.page-agri { --agri: #1f7a3a; --agri-deep: #0f4d24; --agri-soft: #e6f4ea; --gold: #c9971a; }
+.agri-top { background: #0b3d1d; overflow: hidden; }
+.agri-top .agri-bg { position: absolute; inset: 0; background: linear-gradient(100deg, rgba(6, 40, 18, .94) 0%, rgba(10, 61, 29, .82) 45%, rgba(10, 61, 29, .35) 100%), url(img/agri-padi.webp) center / cover; }
+.agri-top::before { opacity: .5; }
+.agri-top .label { color: #f5c542; }
+.agri-top .lead { color: #d9eedf; }
+.agri-top .container { grid-template-columns: 1.2fr .8fr; }
+.agri-pack { margin: 0; display: flex; justify-content: center; }
+.agri-pack img { width: min(300px, 70%); height: auto; border-radius: 18px; box-shadow: 0 40px 70px -25px rgba(0, 0, 0, .65); animation: pack-float 6s ease-in-out infinite; }
+@keyframes pack-float { 0%, 100% { transform: translateY(0) rotate(-1.5deg); } 50% { transform: translateY(-14px) rotate(1deg); } }
+.page-agri .site-header:not(.scrolled) .btn-primary { color: var(--agri-deep); }
+.page-agri .section-head .label { color: var(--agri); }
+.page-agri .icon { background: var(--agri-soft); color: var(--agri); }
+.page-agri .service:hover { border-color: var(--agri); }
+.page-agri .service:hover .icon { background: var(--agri); color: #fff; }
+.agri-services { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-6); }
+.agri-services .service p { color: var(--ink-muted); margin: 8px 0 0; }
+
+.gm { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+.gm-new { display: inline-block; padding: 5px 12px; border-radius: 999px; background: var(--gold); color: #fff; font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+.gm-logo { display: block; width: 190px; height: auto; margin: 16px 0 8px; }
+.gm-tag { font-size: 20px; font-weight: 700; color: var(--agri); margin: 8px 0 12px; }
+.gm-copy > p { color: var(--ink-muted); }
+.gm-nutri { display: flex; gap: 12px; margin: 22px 0 18px; flex-wrap: wrap; }
+.gm-nutri span { display: grid; place-items: center; width: 92px; height: 92px; border-radius: 50%; border: 2px solid var(--gold); background: radial-gradient(circle at 30% 30%, #fffbea, #f6ecc8); text-align: center; }
+.gm-nutri b { font-size: 22px; color: var(--agri-deep); line-height: 1; }
+.gm-nutri small { font-size: 11px; color: var(--ink-muted); font-weight: 600; margin-top: -14px; }
+.gm-badges { list-style: none; padding: 0; margin: 0; display: flex; gap: 8px; flex-wrap: wrap; }
+.gm-badges li { padding: 8px 14px; border-radius: 999px; background: var(--agri-soft); color: var(--agri-deep); font-weight: 700; font-size: 13px; }
+.gm-visual { margin: 0; position: relative; }
+.gm-visual > img:first-child { width: 100%; height: 440px; object-fit: cover; border-radius: 20px; display: block; }
+.gm-visual-pack { position: absolute; right: 24px; bottom: -28px; width: 150px; height: auto; border-radius: 14px; box-shadow: 0 24px 40px -16px rgba(0, 0, 0, .55); border: 3px solid #fff; }
+
+.gm-benefits { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-6); }
+.gm-b { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 24px; transition: transform .3s var(--ease), border-color .3s, box-shadow .3s; }
+.gm-b:hover { transform: translateY(-6px); border-color: var(--agri); box-shadow: 0 20px 36px -24px rgba(15, 77, 36, .45); }
+.gm-b .n { color: var(--gold); font-weight: 800; font-size: 14px; }
+.gm-b h3 { font-size: 18px; line-height: 24px; margin: 8px 0 6px; }
+.gm-b p { margin: 0; color: var(--ink-muted); }
+
+.agri-dark { background: #0c2e18; }
+.agri-dark .label { color: #f5c542; }
+.gm-4r { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-6); }
+.r4 { border-top: 2px solid rgba(255, 255, 255, .15); padding-top: 20px; }
+.r4 .r { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 12px; background: #f5c542; color: #0c2e18; font-weight: 800; font-size: 22px; }
+.r4 small { display: block; margin-top: 14px; color: #f5c542; font-weight: 700; letter-spacing: .06em; font-size: 12px; }
+.r4 h3 { font-size: 20px; margin: 4px 0 8px; }
+.r4 p { margin: 0; }
+
+.gm-table { overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+.gm-table table { width: 100%; border-collapse: collapse; min-width: 620px; }
+.gm-table th { text-align: left; background: var(--agri-deep); color: #fff; font-size: 13px; letter-spacing: .04em; text-transform: uppercase; padding: 14px 18px; }
+.gm-table td { padding: 16px 18px; border-top: 1px solid var(--line); vertical-align: top; }
+.gm-table tbody tr:nth-child(even) td { background: #f7fbf8; }
+.gm-note { margin: 20px 0 0; padding: 16px 18px; border-radius: 12px; background: var(--agri-soft); color: #23412d; font-size: 14px; line-height: 22px; }
+
+.gm-safety { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-6); }
+.gm-safety > div { display: flex; gap: 14px; align-items: flex-start; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+.gm-safety .warn { flex: none; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: #fff1d6; color: #a16207; font-weight: 800; font-size: 18px; }
+.gm-safety h3 { font-size: 17px; margin: 4px 0 4px; }
+.gm-safety p { margin: 0; color: var(--ink-muted); }
+.agri-cta { background: linear-gradient(135deg, #0f4d24 0%, #1f7a3a 60%, #3a9d4f 100%); }
+
+@media (max-width: 900px) {
+  .agri-top .container, .gm { grid-template-columns: 1fr; }
+  .agri-pack img { width: 200px; }
+  .agri-services, .gm-benefits, .gm-safety { grid-template-columns: 1fr 1fr; }
+  .gm-4r { grid-template-columns: 1fr 1fr; }
+  .gm-visual > img:first-child { height: 300px; }
+}
+@media (max-width: 560px) { .agri-services, .gm-benefits, .gm-safety, .gm-4r { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .agri-pack img { animation: none; } }
+.agri-dark .section-head .label { color: #f5c542; }
+/* If the reveal script does not run, show everything anyway */
+@keyframes reveal-fallback { to { opacity: 1; transform: none; } }
+.page-agri .reveal:not(.in) { animation: reveal-fallback .6s ease 1.8s forwards; }
+/* If the reveal script does not run, show everything anyway */
+@keyframes reveal-fallback { to { opacity: 1; transform: none; } }
+.page-agri .reveal:not(.in) { animation: reveal-fallback .6s ease 2.5s forwards; }
+/* 5 service cards: 3 on top, 2 wider below, no empty slot */
+@media (min-width: 901px) {
+  .agri-services { grid-template-columns: repeat(6, 1fr); }
+  .agri-services .service { grid-column: span 2; }
+  .agri-services .service:nth-child(4), .agri-services .service:nth-child(5) { grid-column: span 3; }
+}
+/* ---------- Banner video ---------- */
+.agri-top .agri-bg { background: #0b3d1d url(img/agri-video-poster.webp) center / cover; }
+.agri-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.agri-top .agri-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(100deg, rgba(6, 40, 18, .92) 0%, rgba(10, 61, 29, .78) 38%, rgba(10, 61, 29, .25) 70%, rgba(10, 61, 29, .05) 100%); }
+.agri-top .container { position: relative; z-index: 1; grid-template-columns: 1fr; }
+.agri-top .container > div { max-width: 620px; }
+.agri-top { min-height: 640px; display: flex; align-items: center; }
+@media (max-width: 900px) {
+  .agri-top { min-height: 560px; }
+  .agri-top .agri-bg::after { background: linear-gradient(180deg, rgba(6, 40, 18, .55) 0%, rgba(6, 40, 18, .88) 100%); }
+}
+.agri-top > .container { width: 100%; }

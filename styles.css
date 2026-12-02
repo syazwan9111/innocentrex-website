@@ -294,7 +294,7 @@ section { padding: 96px 0; }
 }
 @media (max-width: 560px) { .inhc-areas, .inhc-steps { grid-template-columns: 1fr; } }
 .nav a, .nav .btn { white-space: nowrap; }
-@media (max-width: 1140px) and (min-width: 901px) { .nav { gap: 14px; } .nav a:not(.btn) { font-size: 14px; } .site-header .wordmark { font-size: 21px; } .site-header .wordmark img { width: 34px; } }
+@media (max-width: 1320px) and (min-width: 901px) { .nav { gap: 14px; } .nav a:not(.btn) { font-size: 14px; } .site-header .wordmark { font-size: 21px; } .site-header .wordmark img { width: 34px; } }
 .site-header .container { gap: 24px; }
 
 /* ---------- INHC page ---------- */
@@ -363,3 +363,23 @@ section { padding: 96px 0; }
 @media (max-width: 900px) { .promo-card { grid-template-columns: 1fr; padding: 24px; gap: 24px; } .promo-list { grid-template-columns: 1fr; } .promo-body h2 { font-size: 24px; line-height: 30px; } .promo-band { padding-top: 56px; } }
 @media (prefers-reduced-motion: reduce) { .promo-pill::after, .nav-promo em { animation: none; } }
 @media (max-width: 900px) { .nav .nav-promo { display: none !important; } }
+
+/* ---------- Produk dropdown (ICT, Semakan Rangkaian, Pertanian) ---------- */
+.nav-dd { position: relative; display: flex; align-items: center; }
+.nav-dd > .dd-top { display: inline-flex; align-items: center; gap: 5px; }
+.dd-alert { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); margin: -10px 0 0 -2px; animation: dd-ping 1.8s ease-out infinite; }
+@keyframes dd-ping { 0% { box-shadow: 0 0 0 0 rgba(242, 140, 15, .7); } 80%, 100% { box-shadow: 0 0 0 7px rgba(242, 140, 15, 0); } }
+.dd-caret { width: 12px; height: 12px; transition: transform .25s var(--ease); }
+.nav-dd:hover .dd-caret, .nav-dd.open .dd-caret { transform: rotate(180deg); }
+.dd-menu { position: absolute; top: 100%; left: -16px; width: 330px; margin-top: 14px; padding: 8px; background: #ffffff; border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 22px 44px rgba(0, 40, 110, .18); opacity: 0; visibility: hidden; transform: translateY(6px); transition: opacity .2s, transform .2s, visibility .2s; z-index: 40; }
+.dd-menu::before { content: ""; position: absolute; left: 0; right: 0; top: -16px; height: 16px; }
+.nav-dd:hover .dd-menu, .nav-dd:focus-within .dd-menu, .nav-dd.open .dd-menu { opacity: 1; visibility: visible; transform: none; }
+.nav .dd-menu a { display: block; padding: 11px 14px; border-radius: 11px; opacity: 1; color: var(--ink); white-space: normal; }
+.nav .dd-menu a::after { display: none; }
+.nav .dd-menu a:hover, .nav .dd-menu a[aria-current="page"] { background: #eef4ff; }
+.nav .dd-menu b { display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 700; color: var(--ink); }
+.nav .dd-menu a:hover b { color: var(--brand); }
+.nav .dd-menu small { display: block; margin-top: 2px; font-size: 13px; line-height: 18px; color: var(--ink-muted); font-weight: 500; }
+.nav .dd-menu em { font-style: normal; font-size: 10.5px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; padding: 2px 7px; border-radius: 999px; background: var(--accent); color: #ffffff; line-height: 15px; }
+@media (max-width: 900px) { .nav-dd { display: none; } }
+@media (prefers-reduced-motion: reduce) { .dd-alert { animation: none; } }
