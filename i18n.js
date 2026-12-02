@@ -84,6 +84,10 @@
     'Spesifikasi daripada brosur pengeluar dan mungkin berubah. Konfigurasi sebenar disahkan dalam setiap sebut harga.': 'Specifications are from manufacturer brochures and may change. The exact configuration is confirmed in each quotation.',
 
     // INHC
+    'Semakan selesai · 1.1 minit': 'Check complete · 1.1 min',
+    '7 Kritikal': '7 Critical',
+    '7 Amaran': '7 Warnings',
+    'Laporan PDF sedia': 'PDF report ready',
     'Kelebihan': 'Benefits',
     'Kenapa INHC': 'Why INHC',
     'Proses': 'Process',

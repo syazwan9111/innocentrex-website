@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
-  <link rel="stylesheet" href="../styles.css?v=9">
+  <link rel="stylesheet" href="../styles.css?v=11">
   <link rel="stylesheet" href="../clients.css?v=1">
   <link rel="stylesheet" href="../brands.css?v=2">
 </head>
@@ -44,7 +44,24 @@
             <a class="btn btn-ghost" href="#disemak">Apa yang disemak</a>
           </div>
         </div>
-        <figure class="inhc-shot reveal" style="--d:.25s"><img src="../img/inhc-keputusan.webp" width="1320" height="880" alt="Paparan keputusan INHC: skor kesihatan rangkaian dan pratonton laporan rasmi"></figure>
+        <figure class="inhc-shot inhc-live reveal" style="--d:.25s" id="inhc-live">
+          <div class="shot-frame">
+            <div class="shot-clip">
+              <img src="../img/inhc-keputusan.webp" width="1320" height="880" alt="Paparan keputusan INHC: skor kesihatan rangkaian dan pratonton laporan rasmi">
+              <svg class="score-ov" viewBox="0 0 205 205" aria-hidden="true">
+                <rect width="205" height="205" fill="#fff"/>
+                <circle cx="102.5" cy="102.5" r="88" fill="none" stroke="#eef2f7" stroke-width="18"/>
+                <circle class="arc" cx="102.5" cy="102.5" r="88" fill="none" stroke="#dc2626" stroke-width="18" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" transform="rotate(-90 102.5 102.5)"/>
+                <text class="num" x="102.5" y="111" text-anchor="middle">12</text>
+                <text class="grade" x="102.5" y="136" text-anchor="middle">LEMAH</text>
+              </svg>
+              <span class="scan"></span>
+            </div>
+          </div>
+          <span class="chip chip-done"><i class="dot"></i><span>Semakan selesai · 1.1 minit</span></span>
+          <span class="chip chip-find"><b class="k">7 Kritikal</b><b class="a">7 Amaran</b></span>
+          <span class="chip chip-pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg><span>Laporan PDF sedia</span></span>
+        </figure>
       </div>
     </section>
 
@@ -123,7 +140,7 @@
   <a class="wa-float" href="https://wa.me/60143737911?text=Salam%20Innocentrex%2C%20saya%20ingin%20bertanya%20tentang%20" target="_blank" rel="noopener" aria-label="WhatsApp Innocentrex"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.6z"/><path d="M9 9.5c.3 2.2 2.3 4.2 4.5 4.6l1.2-1.2 1.8.8-.3 1.6c-3.6.4-7.6-3.6-7.2-7.2l1.6-.3.8 1.8z"/></svg><span>WhatsApp kami</span></a>
 
   <!-- ===== LANGUAGE (BM / EN) + E-MAIL ===== -->
-  <script src="../i18n.js?v=5"></script>
+  <script src="../i18n.js?v=6"></script>
   <script src="../email.js?v=1"></script>
 
   <script>
@@ -136,6 +153,34 @@
     }, { threshold: 0.12 });
     document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
     setTimeout(function () { document.querySelectorAll('.reveal:not(.in)').forEach(function (el) { var r = el.getBoundingClientRect(); if (r.top < innerHeight && r.bottom > 0) el.classList.add('in'); }); }, 1200);
+  })();
+  </script>
+  <script>
+  /* Animated INHC screen: scan line, score counting up, result chips */
+  (function () {
+    var fig = document.getElementById('inhc-live'); if (!fig) return;
+    var num = fig.querySelector('.num'), arc = fig.querySelector('.arc');
+    var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var TARGET = 12;
+    function setScore(v) { num.textContent = Math.round(v); arc.style.strokeDashoffset = 100 - v; }
+    if (still) { setScore(TARGET); fig.classList.add('is-done'); return; }
+    function count() {
+      var t0 = null, dur = 1400;
+      function step(t) {
+        if (!t0) t0 = t;
+        var p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 3);
+        setScore(TARGET * e);
+        if (p < 1) requestAnimationFrame(step); else fig.classList.add('is-done');
+      }
+      requestAnimationFrame(step);
+    }
+    function cycle() {
+      fig.classList.remove('is-scanning', 'is-counting', 'is-done'); void fig.offsetWidth;
+      setScore(0); fig.classList.add('is-scanning');
+      setTimeout(function () { fig.classList.add('is-counting'); count(); }, 2000);
+    }
+    setTimeout(cycle, 900);
+    setInterval(cycle, 11000);
   })();
   </script>
 </body>
