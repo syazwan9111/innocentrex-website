@@ -75,6 +75,10 @@
     'Suis & pelayan': 'Switches & servers',
     'Komputer, suis & pelayan': 'Computers, switches & servers',
     'Portal Wi-Fi & bil': 'Wi-Fi portal & billing',
+    'Wi-Fi, rangkaian & firewall': 'Wi-Fi, networking & firewalls',
+    'Komputer, pelayan & komunikasi': 'Computers, servers & communications',
+    'CCTV & kawalan akses': 'CCTV & access control',
+    'SmartBoard & Audio Visual': 'SmartBoards & Audio Visual',
     'Spesifikasi daripada brosur pengeluar dan mungkin berubah. Konfigurasi sebenar disahkan dalam setiap sebut harga.': 'Specifications are from manufacturer brochures and may change. The exact configuration is confirmed in each quotation.',
 
     // Services
