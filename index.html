@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
-  <link rel="stylesheet" href="styles.css?v=7">
+  <link rel="stylesheet" href="styles.css?v=8">
   <link rel="stylesheet" href="clients.css?v=1">
   <link rel="stylesheet" href="brands.css?v=2">
 </head>
@@ -22,6 +22,7 @@
       <nav class="nav">
         <a href="#jenama">Produk</a>
         <a href="#perkhidmatan">Perkhidmatan</a>
+        <a href="#inhc">Semakan Rangkaian</a>
         <a href="#pelanggan">Pelanggan</a>
         <a href="#tentang">Tentang Kami</a>
         <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Tukar bahasa / Change language"><span data-l="ms">BM</span><span data-l="en">EN</span></button>
@@ -58,7 +59,7 @@
               <li><span>Papan pintar, Bilik Kuliah 2</span><span class="st">Menyemak</span></li>
             </ul>
           </div>
-          <p class="live-note">Contoh paparan</p>
+          <p class="live-note">Contoh paparan · <a href="#inhc">Kenali INHC →</a></p>
         </div>
       </div>
     </section>
@@ -219,6 +220,58 @@
       </div>
     </section>
 
+    <!-- ===== INHC: Innocentrex Network Health Check ===== -->
+    <section id="inhc" class="alt inhc">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="label">Produk Innocentrex · INHC</span>
+          <h2 class="heading-1">Rangkaian perlahan? Kami kenal pasti puncanya dalam satu lawatan.</h2>
+          <p>INHC (Innocentrex Network Health Check) ialah perisian semakan kesihatan rangkaian yang dibangunkan sendiri oleh Innocentrex. Juruteknik kami menyemak rangkaian, peranti, Wi-Fi dan internet di premis anda, lalu menyerahkan laporan rasmi dalam Bahasa Melayu lengkap dengan skor dan cadangan tindakan.</p>
+        </div>
+        <div class="inhc-hero">
+          <figure class="inhc-shot reveal"><img src="img/inhc-keputusan.webp" width="1320" height="880" loading="lazy" alt="Paparan keputusan INHC: skor kesihatan rangkaian dan pratonton laporan rasmi"></figure>
+          <ul class="inhc-benefits">
+            <li class="reveal" style="--d:0.00s"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span><div><h3>Punca sebenar, bukan tekaan</h3><p>Internet perlahan, Wi-Fi terputus, printer atau CCTV offline: INHC menyemak dari PC pengguna hingga ke ISP untuk mengenal pasti di mana masalahnya.</p></div></li>
+            <li class="reveal" style="--d:0.08s"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 9 9"/><path d="M12 7v5l3 2"/></svg></span><div><h3>Skor 0–100 yang mudah difahami</h3><p>Setiap penemuan diberi tahap Kritikal, Amaran atau OK, bersama cadangan tindakan yang jelas.</p></div></li>
+            <li class="reveal" style="--d:0.16s"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span><div><h3>Laporan rasmi Bahasa Melayu</h3><p>Laporan PDF dengan ruang tandatangan wakil agensi, serta senarai inventori peranti dalam Excel.</p></div></li>
+            <li class="reveal" style="--d:0.24s"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><div><h3>Bukti sebelum &amp; selepas</h3><p>Semakan ulangan memaparkan skor lama dan baharu, supaya hasil pembaikan boleh dilihat dan diukur.</p></div></li>
+          </ul>
+        </div>
+        <p class="inhc-note reveal">Tiada perisian dipasang pada sistem anda. Semakan dijalankan dari komputer riba juruteknik Innocentrex.</p>
+
+        <div class="sub-head reveal"><h3>Apa yang disemak</h3><span class="muted">8 bahagian dalam satu laporan</span></div>
+        <div class="inhc-areas">
+          <div class="acard reveal" style="--d:0.00s"><span class="n">01</span><strong>Komputer pengguna</strong><span>OS tamat sokongan, RAM, laju &amp; duplex kabel meja</span></div>
+          <div class="acard reveal" style="--d:0.05s"><span class="n">02</span><strong>LAN</strong><span>Gateway, DHCP, DNS, MTU dan konflik IP</span></div>
+          <div class="acard reveal" style="--d:0.10s"><span class="n">03</span><strong>Internet (WAN)</strong><span>Latency, jitter, packet loss dan laju sebenar berbanding pakej ISP</span></div>
+          <div class="acard reveal" style="--d:0.15s"><span class="n">04</span><strong>Wi-Fi</strong><span>Kekuatan isyarat, channel sesak, standard lama dan keselamatan</span></div>
+          <div class="acard reveal" style="--d:0.00s"><span class="n">05</span><strong>Inventori peranti</strong><span>Semua peranti aktif: IP, MAC, jenama dan jenis</span></div>
+          <div class="acard reveal" style="--d:0.05s"><span class="n">06</span><strong>Switch &amp; printer</strong><span>Ralat port, PoE, CPU dan toner melalui SNMP v2c / v3</span></div>
+          <div class="acard reveal" style="--d:0.10s"><span class="n">07</span><strong>Topologi</strong><span>Peta sambungan switch dan port setiap peranti</span></div>
+          <div class="acard reveal" style="--d:0.15s"><span class="n">08</span><strong>Laporan</strong><span>Skor 0–100, cadangan tindakan, PDF dan perbandingan sebelum / selepas</span></div>
+        </div>
+
+        <div class="inhc-pair">
+          <figure class="inhc-shot reveal"><img src="img/inhc-semakan-baharu.webp" width="1320" height="880" loading="lazy" alt="Borang Semakan Baharu dalam aplikasi INHC"><figcaption>Borang semakan: modul dipilih mengikut keperluan lokasi.</figcaption></figure>
+          <figure class="inhc-shot reveal" style="--d:.1s"><img src="img/inhc-topologi.webp" width="1022" height="478" loading="lazy" alt="Peta topologi rangkaian dalam laporan INHC"><figcaption>Peta topologi: switch mana bersambung ke mana, dan setiap peranti berada di port mana.</figcaption></figure>
+        </div>
+
+        <div class="sub-head reveal"><h3>Bagaimana semakan dijalankan</h3></div>
+        <ol class="inhc-steps">
+          <li class="reveal" style="--d:0.0s"><span class="n">01</span><h4>Kebenaran &amp; persediaan</h4><p>Kami dapatkan kebenaran bertulis dan akses SNMP baca sahaja daripada pentadbir ICT anda.</p></li>
+          <li class="reveal" style="--d:0.1s"><span class="n">02</span><h4>Sambung di lokasi aduan</h4><p>Komputer riba juruteknik disambung ke port meja pengguna atau Wi-Fi di lokasi.</p></li>
+          <li class="reveal" style="--d:0.2s"><span class="n">03</span><h4>Semakan automatik</h4><p>INHC menyemak rangkaian, peranti, Wi-Fi dan internet dalam beberapa minit.</p></li>
+          <li class="reveal" style="--d:0.3s"><span class="n">04</span><h4>Laporan diserahkan</h4><p>Laporan PDF dan senarai inventori diserahkan untuk tindakan dan rekod anda.</p></li>
+        </ol>
+
+        <div class="inhc-cta reveal">
+          <div><h3>Tempah semakan kesihatan rangkaian untuk pejabat anda.</h3><p>Beritahu kami lokasi dan masalah yang dihadapi, dan kami akan aturkan lawatan.</p></div>
+          <a class="btn btn-wa" href="https://wa.me/60143737911?text=Salam%20Innocentrex%2C%20saya%20ingin%20tempah%20semakan%20kesihatan%20rangkaian%20(INHC)%20untuk%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.6z"/><path d="M9 9.5c.3 2.2 2.3 4.2 4.5 4.6l1.2-1.2 1.8.8-.3 1.6c-3.6.4-7.6-3.6-7.2-7.2l1.6-.3.8 1.8z"/></svg> Tempah semakan INHC</a>
+        </div>
+        <p class="fine">Semakan dijalankan dengan kebenaran bertulis dan terhad kepada kesihatan serta prestasi rangkaian (bukan ujian penembusan). Paparan di atas menggunakan data simulasi.</p>
+      </div>
+    </section>
+
     <!-- ===== HOW WE WORK ===== -->
     <section class="dark">
       <div class="container">
@@ -306,7 +359,7 @@
   <a class="wa-float" href="https://wa.me/60143737911?text=Salam%20Innocentrex%2C%20saya%20ingin%20bertanya%20tentang%20" target="_blank" rel="noopener" aria-label="WhatsApp Innocentrex"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.6z"/><path d="M9 9.5c.3 2.2 2.3 4.2 4.5 4.6l1.2-1.2 1.8.8-.3 1.6c-3.6.4-7.6-3.6-7.2-7.2l1.6-.3.8 1.8z"/></svg><span>WhatsApp kami</span></a>
 
   <!-- ===== LANGUAGE (BM / EN) ===== -->
-  <script src="i18n.js?v=3"></script>
+  <script src="i18n.js?v=4"></script>
   <script src="email.js?v=1"></script>
 
   <!-- ===== ANIMATION ===== -->

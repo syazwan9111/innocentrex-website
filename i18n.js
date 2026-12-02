@@ -83,6 +83,53 @@
     'SmartBoard & Audio Visual': 'SmartBoards & Audio Visual',
     'Spesifikasi daripada brosur pengeluar dan mungkin berubah. Konfigurasi sebenar disahkan dalam setiap sebut harga.': 'Specifications are from manufacturer brochures and may change. The exact configuration is confirmed in each quotation.',
 
+    // INHC
+    'Semakan Rangkaian': 'Network Check',
+    'Contoh paparan ·': 'Sample display ·',
+    'Kenali INHC →': 'Discover INHC →',
+    'Produk Innocentrex · INHC': 'Innocentrex product · INHC',
+    'Rangkaian perlahan? Kami kenal pasti puncanya dalam satu lawatan.': 'Slow network? We pinpoint the cause in a single visit.',
+    'INHC (Innocentrex Network Health Check) ialah perisian semakan kesihatan rangkaian yang dibangunkan sendiri oleh Innocentrex. Juruteknik kami menyemak rangkaian, peranti, Wi-Fi dan internet di premis anda, lalu menyerahkan laporan rasmi dalam Bahasa Melayu lengkap dengan skor dan cadangan tindakan.': 'INHC (Innocentrex Network Health Check) is network health-check software developed in-house by Innocentrex. Our technicians check the network, devices, Wi-Fi and internet at your premises, then hand over a formal report in Bahasa Malaysia with a score and recommended actions.',
+    'Punca sebenar, bukan tekaan': 'The real cause, not guesswork',
+    'Internet perlahan, Wi-Fi terputus, printer atau CCTV offline: INHC menyemak dari PC pengguna hingga ke ISP untuk mengenal pasti di mana masalahnya.': 'Slow internet, dropping Wi-Fi, printers or CCTV offline: INHC checks everything from the user’s PC to the ISP to find where the problem is.',
+    'Skor 0–100 yang mudah difahami': 'A clear 0–100 score',
+    'Setiap penemuan diberi tahap Kritikal, Amaran atau OK, bersama cadangan tindakan yang jelas.': 'Every finding is rated Critical, Warning or OK, with a clear recommended action.',
+    'Laporan rasmi Bahasa Melayu': 'Formal report in Bahasa Malaysia',
+    'Laporan PDF dengan ruang tandatangan wakil agensi, serta senarai inventori peranti dalam Excel.': 'A PDF report with space for the agency representative’s signature, plus a device inventory in Excel.',
+    'Bukti sebelum & selepas': 'Before & after proof',
+    'Semakan ulangan memaparkan skor lama dan baharu, supaya hasil pembaikan boleh dilihat dan diukur.': 'A repeat check shows the old and new scores, so the results of any fix can be seen and measured.',
+    'Tiada perisian dipasang pada sistem anda. Semakan dijalankan dari komputer riba juruteknik Innocentrex.': 'Nothing is installed on your systems. The check runs from an Innocentrex technician’s laptop.',
+    'Apa yang disemak': 'What we check',
+    '8 bahagian dalam satu laporan': '8 areas in one report',
+    'Komputer pengguna': 'User computers',
+    'OS tamat sokongan, RAM, laju & duplex kabel meja': 'End-of-support OS, RAM, desk cable speed & duplex',
+    'Gateway, DHCP, DNS, MTU dan konflik IP': 'Gateway, DHCP, DNS, MTU and IP conflicts',
+    'Latency, jitter, packet loss dan laju sebenar berbanding pakej ISP': 'Latency, jitter, packet loss and actual speed versus your ISP package',
+    'Kekuatan isyarat, channel sesak, standard lama dan keselamatan': 'Signal strength, congested channels, legacy standards and security',
+    'Inventori peranti': 'Device inventory',
+    'Semua peranti aktif: IP, MAC, jenama dan jenis': 'Every active device: IP, MAC, brand and type',
+    'Switch & printer': 'Switches & printers',
+    'Ralat port, PoE, CPU dan toner melalui SNMP v2c / v3': 'Port errors, PoE, CPU and toner via SNMP v2c / v3',
+    'Topologi': 'Topology',
+    'Peta sambungan switch dan port setiap peranti': 'A map of switch links and each device’s port',
+    'Laporan': 'Report',
+    'Skor 0–100, cadangan tindakan, PDF dan perbandingan sebelum / selepas': '0–100 score, recommended actions, PDF and before / after comparison',
+    'Borang semakan: modul dipilih mengikut keperluan lokasi.': 'Check form: modules are chosen to suit each site.',
+    'Peta topologi: switch mana bersambung ke mana, dan setiap peranti berada di port mana.': 'Topology map: which switch connects to which, and which port each device is on.',
+    'Bagaimana semakan dijalankan': 'How the check works',
+    'Kebenaran & persediaan': 'Permission & preparation',
+    'Kami dapatkan kebenaran bertulis dan akses SNMP baca sahaja daripada pentadbir ICT anda.': 'We obtain written permission and read-only SNMP access from your ICT administrator.',
+    'Sambung di lokasi aduan': 'Connect on site',
+    'Komputer riba juruteknik disambung ke port meja pengguna atau Wi-Fi di lokasi.': 'The technician’s laptop connects to a user’s desk port or the site Wi-Fi.',
+    'Semakan automatik': 'Automatic check',
+    'INHC menyemak rangkaian, peranti, Wi-Fi dan internet dalam beberapa minit.': 'INHC checks the network, devices, Wi-Fi and internet in a few minutes.',
+    'Laporan diserahkan': 'Report handed over',
+    'Laporan PDF dan senarai inventori diserahkan untuk tindakan dan rekod anda.': 'The PDF report and inventory list are handed over for your action and records.',
+    'Tempah semakan kesihatan rangkaian untuk pejabat anda.': 'Book a network health check for your office.',
+    'Beritahu kami lokasi dan masalah yang dihadapi, dan kami akan aturkan lawatan.': 'Tell us the location and the problems you are facing, and we will arrange a visit.',
+    'Tempah semakan INHC': 'Book an INHC check',
+    'Semakan dijalankan dengan kebenaran bertulis dan terhad kepada kesihatan serta prestasi rangkaian (bukan ujian penembusan). Paparan di atas menggunakan data simulasi.': 'Checks are carried out with written permission and are limited to network health and performance (not penetration testing). The screens above use simulated data.',
+
     // Services
     'Penyelesaian & perkhidmatan ICT': 'ICT solutions & services',
     'Dari reka bentuk dan bekalan hingga pemasangan, penyelenggaraan dan latihan.': 'From design and supply to installation, maintenance and training.',
@@ -157,7 +204,8 @@
   // WhatsApp pre-filled messages
   var WA_EN = {
     'Salam Innocentrex, saya ingin minta sebut harga untuk ': 'Hello Innocentrex, I would like a quotation for ',
-    'Salam Innocentrex, saya ingin bertanya tentang ': 'Hello Innocentrex, I would like to ask about '
+    'Salam Innocentrex, saya ingin bertanya tentang ': 'Hello Innocentrex, I would like to ask about ',
+    'Salam Innocentrex, saya ingin tempah semakan kesihatan rangkaian (INHC) untuk ': 'Hello Innocentrex, I would like to book a network health check (INHC) for '
   };
 
   // Which language? A ?lang=en or ?lang=ms link wins, then the visitor's last choice, then Bahasa Malaysia
