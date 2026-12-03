@@ -19,6 +19,11 @@
     'Tentang Kami': 'About Us',
     'Hubungi kami': 'Contact us',
 
+    // Bottom tab menu on phones (tabbar.js)
+    'Utama': 'Home',
+    'Servis': 'Services',
+    'Tentang': 'About',
+
     // Hero
     'Innocentrex (M) Sdn. Bhd. · Sejak 2005': 'Innocentrex (M) Sdn. Bhd. · Since 2005',
     'Teknologi yang boleh dipercayai untuk sektor awam.': 'Technology the public sector can rely on.',
