@@ -19,6 +19,17 @@
     'Tentang Kami': 'About Us',
     'Hubungi kami': 'Contact us',
 
+    // SmartBoard photo gallery
+    'Papan putih digital': 'Digital whiteboard',
+    'Bilik mesyuarat': 'Meeting room',
+    'Skrin 4K di atas stand': '4K screen on a mobile stand',
+    'Persidangan video': 'Video conferencing',
+    'Pembentangan interaktif': 'Interactive presentation',
+    'Skrin utama Android': 'Android home screen',
+    'Bilik mesyuarat pintar': 'Smart meeting room',
+    'Tulisan sentuh lancar': 'Smooth touch writing',
+    'Minta sebut harga': 'Request a quotation',
+
     // Bottom tab menu on phones (tabbar.js)
     'Utama': 'Home',
     'Servis': 'Services',
